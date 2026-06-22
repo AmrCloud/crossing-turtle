@@ -9,8 +9,7 @@ Cross the road as a turtle while dodging oncoming cars. Every time you successfu
 
 A simple arcade-style game built as part of the **100 Days of Code** challenge using Python's built-in `turtle` library.
 
-![Screenshot 1](assets/screenshot1.png)
-![Screenshot 2](assets/screenshot2.png)
+<img src="assets/screenshot1.png" width="350" height="350"> <img src="assets/screenshot2.png" width="350" height="350">
 
 ---
 
@@ -83,7 +82,6 @@ crossing-turtle/
 - [x] Cars spawn on a timer (not every frame)
 - [x] Car speed increases each level
 - [x] Collision detection between player and cars
-- [ ] Clean game over screen with restart option
 
 ---
 
